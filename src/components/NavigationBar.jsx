@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/sheet";
 import { Menu, X } from "lucide-react";
 
-export default function Navbar() {
+export default function NavigationBar() {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
     <div className="border b">
@@ -37,17 +37,14 @@ export default function Navbar() {
             <button className="bg text-white rounded-[10px] bgh px-8 py-2 text-[18px] ml-5 font-[500]">
               Log in
             </button>
-            
           </div>
           <Sheet>
-            {/* Trigger button (hamburger icon) */}
             <SheetTrigger asChild className="block lg:hidden ml-auto">
               <button className=" p-2 rounded-md hover:bg-gray-100">
                 <Menu className="h-6 w-6" />
               </button>
             </SheetTrigger>
 
-            {/* Slide-out panel */}
             <SheetContent side="right">
               <SheetHeader>
                 <SheetTitle>Menu</SheetTitle>
@@ -74,55 +71,7 @@ export default function Navbar() {
               </nav>
             </SheetContent>
           </Sheet>
-
-          
-
-          {/* <button
-            className="lg:hidden focus:outline-none"
-            onClick={() => setMenuOpen(true)}
-          >
-            <Menu className="w-6 h-6" />
-          </button> */}
         </div>
-        {/* <div
-          className={`fixed top-0 right-0 h-full w-64 bg-white shadow-lg transform transition-transform duration-300 z-50 ${
-            menuOpen ? "translate-x-0" : "-translate-x-full"
-          }`}
-        >
-          <div className="flex justify-between items-center p-4 border-b">
-            <h2 className="text-lg font-semibold">Menu</h2>
-            <button
-              onClick={() => setMenuOpen(false)}
-              className="focus:outline-none focus:ring-2 focus:ring-red-500"
-            >
-              <X className="w-7 h-7" />
-            </button>
-          </div>
-
-          <div className="flex flex-col p-4 space-y-4  text-gray-700">
-            <a href="#" className="hover:text-red-500">
-              Home
-            </a>
-            <a href="#" className="hover:text-red-500">
-              Products
-            </a>
-            <a href="#" className="hover:text-red-500">
-              Recipes
-            </a>
-            <a href="#" className="hover:text-red-500">
-              About Us
-            </a>
-            <a href="#" className="hover:text-red-500">
-              Contact
-            </a>
-          </div>
-        </div>
-        {menuOpen && (
-          <div
-            className="fixed inset-0 bg-black bg-opacity-40 z-40"
-            onClick={() => setMenuOpen(false)}
-          />
-        )} */}
       </nav>
     </div>
   );

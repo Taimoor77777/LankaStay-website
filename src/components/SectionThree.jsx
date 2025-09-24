@@ -60,44 +60,31 @@ export default function SectionThree() {
     },
   ];
   return (
-    
-      
-      <div className="container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 my-[80px] md:my-[150px]">
-        {hotels.map((hotel, i) => (
-          <div
-            className={`relative  group `}
-            key={i}
-          >
-            {/* Image Container */}
-            <div className="relative rounded-[30px] overflow-hidden h-48 mb-3">
-              <img
-                src={hotel.image}
-                alt={hotel.title}
-                className="w-full h-full object-cover "
-              />
+    <div className="container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 my-[80px] md:my-[150px]">
+      {hotels.map((hotel, i) => (
+        <div className={`relative  group `} key={i}>
+          <div className="relative rounded-[30px] overflow-hidden h-48 mb-3">
+            <img
+              src={hotel.image}
+              alt={hotel.title}
+              className="w-full h-full object-cover "
+            />
 
-              {/* Popular Choice Badge */}
-              {hotel.isPopular && (
-                <div className="absolute top-0 right-0 bg-blue-600 text-white px-7 py-2 rounded-bl-xl text-[15px] font-[300]">
-                  <span className="font-[500]">Popular</span> Choice
-                </div>
-              )}
-
-              {/* Hover Overlay */}
-              
-            </div>
-
-            {/* Content */}
-            <div className="space-y-1">
-              <h3 className="text-lg font-semibold text-gray-900 group-hover:text-blue-600 transition-colors duration-200">
-                {hotel.title}
-              </h3>
-              <p className="text-sm text-gray-500">{hotel.location}</p>
-            </div>
+            {hotel.isPopular && (
+              <div className="absolute top-0 right-0 bg-blue-600 text-white px-7 py-2 rounded-bl-xl text-[15px] font-[300]">
+                <span className="font-[500]">Popular</span> Choice
+              </div>
+            )}
           </div>
-        ))}
-      </div>
-      
 
+          <div className="space-y-1">
+            <h3 className="text-lg font-semibold text-gray-900 group-hover:text-blue-600 transition-colors duration-200">
+              {hotel.title}
+            </h3>
+            <p className="text-sm text-gray-500">{hotel.location}</p>
+          </div>
+        </div>
+      ))}
+    </div>
   );
 }

@@ -1,6 +1,6 @@
 import './App.css'
 import Footer from './components/Footer'
-import Navbar from './components/navbar'
+import Navbar from './components/NavigationBar'
 import SectionOne from './components/SectionOne'
 import SectionThree from './components/SectionThree'
 import SectionTwo from './components/SectionTwo'
