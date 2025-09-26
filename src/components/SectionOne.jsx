@@ -5,7 +5,7 @@ export default function SectionOne() {
     <>
       <section className="container  grid grid-cols-1 md:grid-cols-2 py-[80px]">
         <div className="flex flex-col justify-center gap-10 items-center text-center md:items-start md:text-start ">
-          <h1 className=" text-[min(5.5vw,43px)] w-full 2xl:w-[60%]">
+          <h1 className=" text-[min(5.5vw,43px)] w-full 2xl:w-[60%] text-[#152c5b] font-[700]">
             Forget Busy Work, Start Next Vacation
           </h1>
           <p className="text-[min(3.5vw,20px)] w-[80%] 2xl:w-[60%] text-[#b0b0b0]">

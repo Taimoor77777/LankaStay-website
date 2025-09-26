@@ -1,21 +1,26 @@
 import './App.css'
-import Footer from './components/Footer'
-import Navbar from './components/NavigationBar'
-import SectionOne from './components/SectionOne'
-import SectionThree from './components/SectionThree'
-import SectionTwo from './components/SectionTwo'
+import DetailsPage from './pages/DetailsPage'
+import { Routes, Route } from "react-router-dom";
+import HomePage from './pages/HomePage'
+import BookingPageOne from './pages/BookingPageOne';
+import BookingPageTwo from './pages/BookingPageTwo';
+import BookingPageThree from './pages/BookingPageThree';
 
 function App() {
   
 
   return (
-    <>
-      <Navbar/>
-      <SectionOne />
-      <SectionTwo />
-      <SectionThree/>
-      <Footer/>
-    </>
+    <Routes>
+      {/* Home Page Route */}
+      <Route path="/" element={<HomePage />} />
+
+      {/* Details Page Route */}
+      <Route path="/details" element={<DetailsPage />} />
+      <Route path="/booking1" element={<BookingPageOne />} />
+      <Route path="/booking2" element={<BookingPageTwo />} />
+      <Route path="/booking3" element={<BookingPageThree />} />
+      
+    </Routes>
   )
 }
 
