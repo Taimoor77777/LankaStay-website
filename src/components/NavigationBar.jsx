@@ -1,5 +1,6 @@
 import React from "react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Sheet,
   SheetContent,
@@ -34,9 +35,11 @@ export default function NavigationBar() {
             <a href="#" className="navlist">
               Contact
             </a>
+            <Link to="/login">
             <button className="bg text-white rounded-[10px] bgh px-8 py-2 text-[18px] ml-5 font-[500]">
               Log in
             </button>
+            </Link>
           </div>
           <Sheet>
             <SheetTrigger asChild className="block lg:hidden ml-auto">
@@ -65,9 +68,11 @@ export default function NavigationBar() {
                 <a href="#" className="navlist">
                   Contact
                 </a>
+                <Link to="/login">
                 <button className="bg text-white rounded-[10px] bgh px-8 py-2 text-[18px] font-[500] w-[50%] mt-4">
                   Log in
                 </button>
+                </Link>
               </nav>
             </SheetContent>
           </Sheet>

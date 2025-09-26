@@ -30,7 +30,7 @@ export default function DetailsTwo() {
           <p className="text-[#b0b0b0]  text-[min(7vw,40px)]">
             <span className="text-[#1abc9c] ">$200</span> per Day
           </p>
-          <Link to = "/booking1">
+          <Link to = "/booking1" className="flex justify-center w-full">
           <button className=" text-[min(3vw,20px)] bg shadow-xl text-white py-2 px-4 rounded-[7px] w-[35%] 2xl:w-full mt-12 ">
             Book Now!
           </button>
